@@ -40,3 +40,5 @@ several themes. The branches contain working code summarized below.
 
   * `lesson5/0-async-with-bug` - adds channels for asynchronously processing metrics data, but execution blocks forever
   * `lesson5/1-async-fixed` - fix previous channel bug by creating a way for the channels to get read
+  * `lesson5/2-tuneable-stop-with-bug` - adds a way to stop processing after N seconds, but has intentional channel bug
+  * `lesson5/3-tuneable-stop-fixed` - fixes intentional bug by doing more in the select statement's stop handler
