@@ -11,9 +11,9 @@ discussed. However because the lessons are implemented as a collection
 of branches, it's possible at any given time to jump ahead or back.
 
 The code on each branch represents a working state described on the
-[[Lesson-Structure]] page.
+[[Lesso  Structure]] page.
 
-If you're unfamiliar with Git, we have a [[Git-Cheatsheet]] to help you.
+If you're unfamiliar with Git, we have a [[Git Cheatsheet]] to help you.
 
 ## Getting Started
 To follow along with the workshop, checkout a new copy of the first
