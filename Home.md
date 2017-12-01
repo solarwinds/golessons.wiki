@@ -14,7 +14,7 @@ own code by following along with the live talk. However because these
 lessons are implemented as a collection of branches, it's possible at
 any given time to jump ahead or back.
 
-If you're unfamiliar with Git, we have a [Git_Cheatsheet] to help you.
+If you're unfamiliar with Git, we have a [Git-Cheatsheet] to help you.
 
 ## Lesson Structure
 
@@ -50,6 +50,8 @@ If you're unfamiliar with Git, we have a [Git_Cheatsheet] to help you.
   * `lesson4/0-testing` - adds a test for a Metric method, Makefile has test target
   * `lesson4/1-mutating-state` - adds a method that mutates a Metric in-place
 
-### Lesson 5 - in-depth channel and goroutine usage
+### Lesson 5
+
+*Themes:* select statement, goroutine usage
 
 
