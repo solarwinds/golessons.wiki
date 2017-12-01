@@ -5,51 +5,34 @@ into Git branches that represent a progression of
 learning, from "hello world!" to a fully fledged web server making use
 of Go's concurrency features to implement asynchronous processing.
 
+To maximize your learning, we recommend that you follow along with the
+moderator, writing your own code to match each lesson as it's being
+discussed. However because the lessons are implemented as a collection
+of branches, it's possible at any given time to jump ahead or back.
 
-We recommend that you follow along with the moderator by checking out
-the first lesson on your own branch and then continuing to build up your
-own code by following along with the live talk. However because these
-lessons are implemented as a collection of branches, it's possible at
-any given time to jump ahead or back.
+The code on each branch represents a working state described on the
+[Lesson-Structure] page.
 
 If you're unfamiliar with Git, we have a [Git-Cheatsheet] to help you.
 
-## Lesson Structure
+## Getting Started
+To follow along with the workshop, checkout a new copy of the first
+lesson on a branch called `workshop`:
+
+`$> git checkout lesson1/0-start`
+`$> git checkout -b workshop`
 
 
-### Lesson 1
+## Running Go Code
+In this workshop we will use both `make` and `go` to run Go code. Keep
+in mind that you can always run a single file with `go run`:
 
-*Themes:* beginning, control of runtime behavior through flags
+`go run main.go`
 
-  * `lesson1/0-start` - prints "hello gophers" and exits
-  * `lesson1/1-flags` - init sets up a bool flag, prints one message
-  * `lesson1/2-flags-with-values` - sets up a second flag, uses in interpolated value
+or pass flags:
 
-### Lesson 2
+`go run main.go --friendly --port=6565`
 
-*Themes:* code structure, HTTP package, basic channel usage, functions as data
 
-  * `lesson2/0-http-handler` - a new "web" package holds a web handler function
-  * `lesson2/1-http-handler-extended` - inject runtime flags into handler
-  * `lesson2/2-channel-for-sigint` - concurrent SIGINT handling via channel/goroutine
-
-### Lesson 3
-
-*Themes:* creating/using complex data types, pointers, serialization
-
-  * `lesson3/0-using-structs` - adds a simple struct
-  * `lesson3/1-struct-in-response` - serializes struct as JSON in web response
-  * `lesson3/2-struct-with-methods` - adds methods and functions for dealing with the Metric struct
-
-### Lesson 4
-
-*Themes:* testing, mutating state, using Makefile
-
-  * `lesson4/0-testing` - adds a test for a Metric method, Makefile has test target
-  * `lesson4/1-mutating-state` - adds a method that mutates a Metric in-place
-
-### Lesson 5
-
-*Themes:* select statement, goroutine usage
 
 
