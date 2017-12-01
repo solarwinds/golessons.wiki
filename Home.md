@@ -15,6 +15,12 @@ The code on each branch represents a working state described on the
 
 If you're unfamiliar with Git, we have a [[Git Cheatsheet]] to help you.
 
+## Pre-Work
+In order to be ready to learn all the material in the workshop, you'll
+need a workstation that has Git, Go, and an editor set up to edit Go
+code. The [[Pre Work]] page describes how to set up these things on
+Linux, Windows, and macOS.
+
 ## Getting Started
 To follow along with the workshop, checkout a new copy of the first
 lesson on a branch called `workshop`:

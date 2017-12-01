@@ -7,7 +7,7 @@ several themes. The branches contain working code summarized below.
 *Themes:* beginning, control of runtime behavior through flags
 
   * `lesson1/0-start` - prints "hello gophers" and exits
-  * `lesson1/1-flags` - init sets up a bool flag, prints one message
+  * `lesson1/1-flags` - init sets up a bool flag, prints conditional message
   * `lesson1/2-flags-with-values` - sets up a second flag, uses in interpolated value
 
 ### Lesson 2
