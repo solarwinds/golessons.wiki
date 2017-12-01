@@ -11,9 +11,13 @@ discussed. However because the lessons are implemented as a collection
 of branches, it's possible at any given time to jump ahead or back.
 
 The code on each branch represents a working state described on the
-[[Lesson Structure]] page.
+[[Lesson Structure]] page. Whether you're following the moderator or
+just jumping into branches to follow along, we encourage you to **play
+with the code** -- try to break it, alter it, etc. If you get into
+trouble, you can always roll back.
 
-If you're unfamiliar with Git, we have a [[Git Cheatsheet]] to help you.
+And if you're unfamiliar with Git, we have a [[Git Cheatsheet]] to help you
+feel confident.
 
 ## Pre-Work
 In order to be ready to learn all the material in the workshop, you'll
