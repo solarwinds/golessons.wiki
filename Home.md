@@ -26,7 +26,11 @@ To follow along with the workshop, checkout a new copy of the first
 lesson on a branch called `workshop`:
 
 `$> git checkout lesson1/0-start`
+
 `$> git checkout -b workshop`
+
+From there, you'll add to the code yourself, building along with the
+moderator.
 
 
 ## Running Go Code
