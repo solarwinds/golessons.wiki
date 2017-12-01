@@ -1,5 +1,3 @@
-# Welcome to the golessons wiki!
-
 ## Lesson Approach
 This wiki is the companion to a collection of Go code files that
 implement a workshop for learning Go basics. The code files are divided
