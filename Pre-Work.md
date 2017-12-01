@@ -1,6 +1,4 @@
-## Pre-Work
-This page describes the work you'll need to do to be ready for the
-workshop.
+This page describes the work you'll need to do to be ready for the workshop.
 
 ### Install Git
 We will be working with Git and GitHub in this workshop. If you haven't installed Git please do so:
