@@ -1,5 +1,3 @@
-# Git Cheatsheet
-
 Don't worry if you're not too familiar with Git -- these commands will
 help you keep your workspace clean.
 
