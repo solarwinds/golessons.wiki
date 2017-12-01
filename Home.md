@@ -43,6 +43,8 @@ or pass flags:
 
 `go run main.go --friendly --port=6565`
 
+or build with make and run:
 
+`make && ./golessons --friendly --port=6565`
 
 
