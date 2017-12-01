@@ -32,7 +32,11 @@ several themes. The branches contain working code summarized below.
 
   * `lesson4/0-testing` - adds a test for a Metric method, Makefile has test target
   * `lesson4/1-mutating-state` - adds a method that mutates a Metric in-place
+  * `lesson4/2-processing-post` - adds a handler (intentionally inefficient) for processing incoming data
 
 ### Lesson 5
 
 *Themes:* select statement, goroutine usage
+
+  * `lesson5/0-async-with-bug` - adds channels for asynchronously processing metrics data, but execution blocks forever
+  * `lesson5/1-async-fixed` - fix previous channel bug by creating a way for the channels to get read
