@@ -36,7 +36,7 @@ several themes. The branches contain working code summarized below.
 
 ### Lesson 5
 
-*Themes:* select statement, goroutine usage
+*Themes:* select statement, goroutine usage, channel blocking behavior
 
   * `lesson5/0-async-with-bug` - adds channels for asynchronously processing metrics data, but execution blocks forever
   * `lesson5/1-async-fixed` - fix previous channel bug by creating a way for the channels to get read
