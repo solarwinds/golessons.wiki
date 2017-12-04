@@ -31,7 +31,7 @@ checkout a new copy of the first lesson on a branch called `workshop`:
 
 `$> cd $GOPATH/src && mkdir -p github.com/solarwinds && cd github.com/solarwinds`
 
-`$> git clone git@github.com:solarwinds/golessons`
+`$> git clone https://github.com/solarwinds/golessons`
 
 `$> git checkout lesson1/0-start`
 
