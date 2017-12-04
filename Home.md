@@ -26,8 +26,12 @@ code. The [[Pre Work]] page describes how to set up these things on
 Linux, Windows, and macOS.
 
 ## Getting Started
-To follow along with the workshop, checkout a new copy of the first
-lesson on a branch called `workshop`:
+To follow along with the workshop, clone this repo into $GOPATH and then
+checkout a new copy of the first lesson on a branch called `workshop`:
+
+`$> cd $GOPATH/src && mkdir -p github.com/solarwinds && cd github.com/solarwinds`
+
+`$> git clone git@github.com:solarwinds/golessons`
 
 `$> git checkout lesson1/0-start`
 
