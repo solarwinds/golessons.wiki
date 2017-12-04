@@ -33,6 +33,8 @@ checkout a new copy of the first lesson on a branch called `workshop`:
 
 `$> git clone https://github.com/solarwinds/golessons`
 
+`$> cd golessons`
+
 `$> git checkout lesson1/0-start`
 
 `$> git checkout -b workshop`
