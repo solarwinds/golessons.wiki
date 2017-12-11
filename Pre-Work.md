@@ -49,6 +49,9 @@ $> gotour
 
 Proceed to complete the first lesson. It gives a good overview of how Go works and will let you feel comfortable starting to read source code.
 
+### Install Postman
+We will be using Postman to send POST payloads to the web server we build. Please install it by going to [https://www.getpostman.com/apps](https://www.getpostman.com/apps)
+
 ### Choose an Editor
 You can edit Go code however you wish, but at a minimum you'll want something that runs formatting and import checking on save and that allows you to jump into function definitions whether in your code or code imported from elsewhere. For all editors, you'll want to have [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) installed: `go get golang.org/x/tools/cmd/goimports`
 
