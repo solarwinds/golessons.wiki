@@ -75,3 +75,6 @@ Go into the preferences and set up a new File Watcher using goimports.
 #### VSCode
 * Set `go.formatTool "goimports"`
 * Set `go.formatOnSave: true`
+
+#### Vim
+Follow instructions from the goimports project, linked above.
