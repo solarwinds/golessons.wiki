@@ -64,8 +64,8 @@ Microsoft's free VSCode editor is quite popular in the Go community. It bears a 
 #### Vim (macvim, gvim, neovim)
 If you're a Vim user, you can install `vim-go`. Make sure to setup goimports to work with it as an on-save functionality.
 
-### 6. go imports on save
-[goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) is a very useful tool that will auto format your code to the `gofmt` specification and will also save you tons of time by helping you manipulate your imports automatically.
+### 6. goimports on save
+[goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) is a very useful tool that will auto format your code to the `gofmt` specification and will also save you tons of time by helping you manipulate your imports automatically. As you'll learn, Go doesn't have arguments over "proper" formatting -- proper Go format is officially the output of the `gofmt` tool. `goimports` offers a superset of `gofmt`'s functionality.
 
 Install with `go get golang.org/x/tools/cmd/goimports`
 
