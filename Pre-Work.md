@@ -35,7 +35,7 @@ One of the great strengths of is the `go` CLI tool, which you’ll use to manage
 
 That directory contains `src`, `bin`, and `pkg` directories. For now just know that all Go source goes into `src`, organized by domain. The `go get` command takes care of this
 
-If the env var isn’t set, the tool will install will automatically set/use `$HOME/go` on Linux or %USERPROFILE%\go. If you want it somewhere else, create the directory and then add `src`,`bin`, and `pkg` subdirectories manually.
+If the env var isn’t set, the tool will install will automatically set/use `$HOME/go` on Linux or %USERPROFILE%\go. **If you want it somewhere else, create the directory and then add `src`,`bin`, and `pkg` subdirectories manually.** Your $GOPATH *must* have these subdirectories to function correctly.
 
 Don't forget to add `$GOPATH` to your environment permanently. For POSIX sysems, this is [what I use](https://github.com/trevrosen/dotfiles/blob/master/zshrc_osx#L14-L19)
 
