@@ -1,6 +1,6 @@
 This page describes the work you'll need to do to be ready for the workshop.
 
-### Install Git
+### 1. Install Git
 We will be working with Git and GitHub in this workshop. If you haven't installed Git please do so:
 
 #### Windows
@@ -30,7 +30,7 @@ You need the Go compiler and CLI tools so you can build/test/analyze Go programs
 * `$> sudo apt update`
 * `$> sudo apt-get install golang-1.9-go`
 
-### Setup $GOPATH
+### 2. Setup $GOPATH
 One of the great strengths of is the `go` CLI tool, which you’ll use to manage source, build binaries, etc. The `go` tool expects a $GOPATH env var to be set to a directory path where the Go workspace will live.
 
 That directory contains `src`, `bin`, and `pkg` directories. For now just know that all Go source goes into `src`, organized by domain. The `go get` command takes care of this
@@ -39,7 +39,7 @@ If the env var isn’t set, the tool will install will automatically set/use `$H
 
 Don't forget to add `$GOPATH` to your environment permanently. For POSIX sysems, this is [what I use](https://github.com/trevrosen/dotfiles/blob/master/zshrc_osx#L14-L19)
 
-### Check your installation and start the Tour
+### 3. Check your installation and start the Tour
 Confirm that your install is working by installing the interactive Go tour. 
 
 ```
@@ -49,10 +49,10 @@ $> gotour
 
 Proceed to complete the first lesson. It gives a good overview of how Go works and will let you feel comfortable starting to read source code.
 
-### Install Postman
+### 4. Install Postman
 We will be using Postman to send POST payloads to the web server we build. Please install it by going to [https://www.getpostman.com/apps](https://www.getpostman.com/apps)
 
-### Choose an Editor
+### 5. Choose an Editor
 You can edit Go code however you wish, but at a minimum you'll want something that runs formatting and import checking on save and that allows you to jump into function definitions whether in your code or code imported from elsewhere. For all editors, you'll want to have [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) installed: `go get golang.org/x/tools/cmd/goimports`
 
 #### GoLand (recommended)
@@ -64,3 +64,14 @@ Microsoft's free VSCode editor is quite popular in the Go community. It bears a 
 #### Vim (macvim, gvim, neovim)
 If you're a Vim user, you can install `vim-go`. Make sure to setup goimports to work with it as an on-save functionality.
 
+### 6. go imports on save
+[goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) is a very useful tool that will auto format your code to the `gofmt` specification and will also save you tons of time by helping you manipulate your imports automatically.
+
+Install with `go get golang.org/x/tools/cmd/goimports`
+
+#### Goland
+Go into the preferences and set up a new File Watcher using goimports.
+
+#### VSCode
+* Set `go.formatTool "goimports"`
+* Set `go.formatOnSave: true`
