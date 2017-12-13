@@ -5,6 +5,7 @@ Below is a list of things you can use to learn more about Go and to stay up-to-d
 * [Effective Go](https://golang.org/doc/effective_go.html) - a document from the Go authors that gives tips and explanations for writing clear, idiomatic Go code
 * [Go by Example](https://gobyexample.com) - a huge collection of practical examples, arranged by topic
 * [Official Go Blog](https://blog.golang.org) - the official blog of the language. Full of articles elucidating features of the language and their usage
+* [Golang Weekly](https://golangweekly.com) - a newsletter rather than a site, this weekly email contains a roundup of new libraries, blog posts, etc to help you stay current
 
 ## Books
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440)
