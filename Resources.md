@@ -1,5 +1,11 @@
 Below is a list of things you can use to learn more about Go and to stay up-to-date with developments in the community.
 
+## Sites to Learn from
+* [A Tour of Go](https://tour.golang.org) - the online version of the tour you ran locally in Pre Work
+* [Effective Go](https://golang.org/doc/effective_go.html) - a document from the Go authors that gives tips and explanations for writing clear, idiomatic Go code
+* [Go by Example](https://gobyexample.com) - a huge collection of practical examples, arranged by topic
+* [Official Go Blog](https://blog.golang.org) - the official blog of the language. Full of articles elucidating features of the language and their usage
+
 ## Books
 * [The Go Programming Language](https://www.amazon.com/Programming-Language-Addison-Wesley-Professional-Computing/dp/0134190440)
 * [Go in Action](https://www.amazon.com/Go-Action-William-Kennedy/dp/1617291781/)
