@@ -28,7 +28,7 @@ You need the Go compiler and CLI tools so you can build/test/analyze Go programs
 
 #### Ubuntu
 * `$> sudo apt update`
-* `$> sudo apt-get install golang-1.9-go`
+* `$> sudo apt-get install golang-1.11-go`
 
 ### 2. Setup $GOPATH
 One of the great strengths of is the `go` CLI tool, which you’ll use to manage source, build binaries, etc. The `go` tool expects a $GOPATH env var to be set to a directory path where the Go workspace will live.
