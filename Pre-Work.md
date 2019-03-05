@@ -62,7 +62,7 @@ The only full-featured IDE available for Go is [GoLand from JetBrains](https://w
 Microsoft's free VSCode editor is quite popular in the Go community. It bears a superficial resemblence to VisualStudio and is **not** an IDE, but the Go packages are very good. After installing VSCode, make sure to install the `vscode-go` package. ([VSCode download](https://code.visualstudio.com), [vscode-go GitHub page](https://github.com/Microsoft/vscode-go))
 
 #### Vim (macvim, gvim, neovim)
-If you're a Vim user, you can install `vim-go`. Make sure to setup goimports to work with it as an on-save functionality.
+If you're a Vim user, you can install `vim-go`. Make sure to setup goimports to work with it as an [on-save functionality](https://github.com/fatih/vim-go/blob/master/doc/vim-go.txt#L1276). Use the setting referenced in that link and set it to `goimports` after install.
 
 ### 6. goimports on save
 [goimports](https://godoc.org/golang.org/x/tools/cmd/goimports) is a very useful tool that will auto format your code to the `gofmt` specification and will also save you tons of time by helping you manipulate your imports automatically. As you'll learn, Go doesn't have arguments over "proper" formatting -- proper Go format is officially the output of the `gofmt` tool. `goimports` offers a superset of `gofmt`'s functionality.
