@@ -31,5 +31,5 @@ Here's a short list of some packages that you will want to use in many, many pro
 * [Cobra](https://github.com/spf13/cobra) - CLI package used by just about any Go CLI tool you can name, including `docker`, `kubectl`, etc
 * [Viper](https://github.com/spf13/viper) - from the maker of Cobra. A sophisticated package for encapsulating your application's configuration.
 * [sqlx](https://github.com/jmoiron/sqlx) - general-purpose extensions to the stdlib's `database/sql` package. Not an ORM, but easier than dealing with the raw driver in the stdlib.
-
+* [testify](https://github.com/stretchr/testify) - assertion library -- a must-have to make writing tests easier
 
